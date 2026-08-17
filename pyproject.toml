@@ -1,0 +1,10 @@
+[project]
+name = "dedupe-scan"
+version = "0.1.0"
+description = "Group duplicate files by size and content hash"
+requires-python = ">=3.10"
+authors = [{ name = "Wyatt Sutton" }]
+license = { text = "MIT" }
+
+[project.scripts]
+dedupe = "dedupe.cli:main"
